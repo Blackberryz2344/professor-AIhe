@@ -1,0 +1,10 @@
+{
+  "name": "LinguistAI",
+  "description": "Uma IA professora de idiomas interativa que ajuda você a praticar conversação e melhorar sua pronúncia através de lições personalizadas.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
